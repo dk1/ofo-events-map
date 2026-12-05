@@ -1,20 +1,5 @@
 [
   {
-    "id": "6439819",
-    "url": "https://ofo25.wildapricot.org/event-6439819",
-    "title": "Niagara Gull Weekend: Explore Niagara - Saturday Dec 5",
-    "when": "05 Dec 2026 9:30 AM - 12:00 PM",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "ongoing": false,
-    "location": "Niagara",
-    "spaces_left": 12,
-    "registration": "Register",
-    "lat": 43.063189,
-    "lng": -79.309809,
-    "geocode_source": "nominatim:Niagara"
-  },
-  {
     "id": "6439824",
     "url": "https://ofo25.wildapricot.org/event-6439824",
     "title": "Dec. 5, 2026 Niagara Gull Weekend - Gull Talk with Justin Peter",
@@ -53,7 +38,7 @@
     "end": "2026-12-06",
     "ongoing": false,
     "location": "Niagara Falls",
-    "spaces_left": 40,
+    "spaces_left": 38,
     "registration": "Register",
     "lat": 43.10656,
     "lng": -79.063904,
@@ -163,5 +148,20 @@
     "lat": 42.285854,
     "lng": -82.97807,
     "geocode_source": "nominatim:Windsor"
+  },
+  {
+    "id": "6946218",
+    "url": "https://ofo25.wildapricot.org/event-6946218",
+    "title": "2027 Alan Wormington Memorial Camp for Young Birders",
+    "when": "21 Aug 2027 2:00 PM \u2013 29 Aug 2027 2:00 PM",
+    "start": "2027-08-21",
+    "end": "2027-08-29",
+    "ongoing": false,
+    "location": "Algonquin Provincial Park",
+    "spaces_left": null,
+    "registration": "Register",
+    "lat": 45.657136,
+    "lng": -78.499539,
+    "geocode_source": "nominatim:Algonquin Provincial Park"
   }
 ]
