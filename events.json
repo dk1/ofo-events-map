@@ -1,35 +1,5 @@
 [
   {
-    "id": "6439824",
-    "url": "https://ofo25.wildapricot.org/event-6439824",
-    "title": "Dec. 5, 2026 Niagara Gull Weekend - Gull Talk with Justin Peter",
-    "when": "05 Dec 2026 1:00 PM - 3:00 PM",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "ongoing": false,
-    "location": "The Glen",
-    "spaces_left": 23,
-    "registration": "Register",
-    "lat": 43.082032,
-    "lng": -79.078016,
-    "geocode_source": "address"
-  },
-  {
-    "id": "6456521",
-    "url": "https://ofo25.wildapricot.org/event-6456521",
-    "title": "Gull Fly By Saturday Dec 5, 2026",
-    "when": "05 Dec 2026 3:30 PM - 6:00 PM",
-    "start": "2026-12-05",
-    "end": "2026-12-05",
-    "ongoing": false,
-    "location": "Niagara on the Lake",
-    "spaces_left": null,
-    "registration": null,
-    "lat": 43.255612,
-    "lng": -79.072326,
-    "geocode_source": "nominatim:Niagara on the Lake"
-  },
-  {
     "id": "6439826",
     "url": "https://ofo25.wildapricot.org/event-6439826",
     "title": "Niagara River Gull Watch (Session 1)",
