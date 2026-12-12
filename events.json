@@ -38,7 +38,7 @@
     "end": "2026-12-20",
     "ongoing": false,
     "location": "Petroglyphs Provincial Park",
-    "spaces_left": 3,
+    "spaces_left": 2,
     "registration": "Register",
     "lat": 44.624806,
     "lng": -78.048324,
@@ -58,6 +58,21 @@
     "lat": 44.304801,
     "lng": -78.31995,
     "geocode_source": "nominatim:Peterborough"
+  },
+  {
+    "id": "6955814",
+    "url": "https://ofo25.wildapricot.org/event-6955814",
+    "title": "Webinar: Making Birding More Inclusive to Neurodivergent People",
+    "when": "06 Jan 2027 7:00 PM - 8:00 PM",
+    "start": "2027-01-06",
+    "end": "2027-01-06",
+    "ongoing": false,
+    "location": "Zoom",
+    "spaces_left": null,
+    "registration": "Register",
+    "lat": null,
+    "lng": null,
+    "geocode_source": "online"
   },
   {
     "id": "6884197",
