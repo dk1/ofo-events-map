@@ -61,5 +61,7 @@ jobs:
         run: |
           [ -s new-trips.md ] || exit 0
           n=$(grep -c '^- ' new-trips.md)
-          { cat new-trips.md; echo; echo "Map: https://dk1.github.io/ofo-events-map/"; } > body.md
+          # The mention is what sends the email: GitHub emails @mentions by
+          # default, whereas a new issue only reaches people watching the repo.
+          { cat new-trips.md; echo; echo "Map: https://dk1.github.io/ofo-events-map/"; echo; echo "@${{ github.repository_owner }}"; } > body.md
           gh issue create --title "$n new OFO trip(s) — $(date -u +%Y-%m-%d)" --body-file body.md
