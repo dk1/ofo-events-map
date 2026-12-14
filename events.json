@@ -88,5 +88,20 @@
     "lat": 42.285854,
     "lng": -82.97807,
     "geocode_source": "nominatim:Windsor"
+  },
+  {
+    "id": "6946218",
+    "url": "https://ofo25.wildapricot.org/event-6946218",
+    "title": "2027 Alan Wormington Memorial Camp for Young Birders",
+    "when": "21 Aug 2027 2:00 PM \u2013 29 Aug 2027 2:00 PM",
+    "start": "2027-08-21",
+    "end": "2027-08-29",
+    "ongoing": false,
+    "location": "Algonquin Provincial Park",
+    "spaces_left": null,
+    "registration": "Register",
+    "lat": 45.657136,
+    "lng": -78.499539,
+    "geocode_source": "nominatim:Algonquin Provincial Park"
   }
 ]
