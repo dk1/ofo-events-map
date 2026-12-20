@@ -1,20 +1,5 @@
 [
   {
-    "id": "6439844",
-    "url": "https://ofo25.wildapricot.org/event-6439844",
-    "title": "Toronto Lakeshore",
-    "when": "19 Dec 2026 9:00 AM - 12:30 PM",
-    "start": "2026-12-19",
-    "end": "2026-12-19",
-    "ongoing": false,
-    "location": "Colonel Sam Smith",
-    "spaces_left": 3,
-    "registration": "Register",
-    "lat": 43.596474,
-    "lng": -79.517628,
-    "geocode_source": "nominatim:Colonel Sam Smith"
-  },
-  {
     "id": "6512210",
     "url": "https://ofo25.wildapricot.org/event-6512210",
     "title": "Petroglyphs Provincial Park",
@@ -23,7 +8,7 @@
     "end": "2026-12-20",
     "ongoing": false,
     "location": "Petroglyphs Provincial Park",
-    "spaces_left": 3,
+    "spaces_left": 13,
     "registration": "Register",
     "lat": 44.624806,
     "lng": -78.048324,
