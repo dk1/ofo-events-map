@@ -1,20 +1,5 @@
 [
   {
-    "id": "6512210",
-    "url": "https://ofo25.wildapricot.org/event-6512210",
-    "title": "Petroglyphs Provincial Park",
-    "when": "20 Dec 2026 8:30 AM - 3:30 PM",
-    "start": "2026-12-20",
-    "end": "2026-12-20",
-    "ongoing": false,
-    "location": "Petroglyphs Provincial Park",
-    "spaces_left": 13,
-    "registration": "Register",
-    "lat": 44.624806,
-    "lng": -78.048324,
-    "geocode_source": "nominatim:Petroglyphs Provincial Park"
-  },
-  {
     "id": "6884209",
     "url": "https://ofo25.wildapricot.org/event-6884209",
     "title": "Peterborough Area",
@@ -23,7 +8,7 @@
     "end": "2027-01-01",
     "ongoing": false,
     "location": "Peterborough",
-    "spaces_left": 17,
+    "spaces_left": 16,
     "registration": "Register",
     "lat": 44.304801,
     "lng": -78.31995,
