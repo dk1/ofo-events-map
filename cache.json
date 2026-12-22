@@ -4,6 +4,11 @@
     "lng": -79.32159,
     "source": "address"
   },
+  "188 Ross Rd, Smooth Rock Falls, ON": {
+    "lat": 49.282545,
+    "lng": -81.622569,
+    "source": "nominatim:188 Ross Rd, Smooth Rock Falls, ON"
+  },
   "3050 Niagara Pkwy, Niagara Falls, ON": {
     "lat": 43.082032,
     "lng": -79.078016,
@@ -43,6 +48,11 @@
     "lat": 44.042228,
     "lng": -77.737007,
     "source": "nominatim:Brighton"
+  },
+  "Caledonia": {
+    "lat": 43.692323,
+    "lng": -79.46534,
+    "source": "nominatim:Caledonia"
   },
   "Cobden": {
     "lat": 45.627623,
@@ -148,6 +158,11 @@
     "lat": 43.950152,
     "lng": -79.836152,
     "source": "nominatim:Palgrave"
+  },
+  "Pelee Island": {
+    "lat": 41.778324,
+    "lng": -82.659278,
+    "source": "nominatim:Pelee Island"
   },
   "Peterborough": {
     "lat": 44.304801,
