@@ -1,20 +1,5 @@
 [
   {
-    "id": "6884209",
-    "url": "https://ofo25.wildapricot.org/event-6884209",
-    "title": "Peterborough Area",
-    "when": "01 Jan 2027 8:30 AM - 3:30 PM",
-    "start": "2027-01-01",
-    "end": "2027-01-01",
-    "ongoing": false,
-    "location": "Peterborough",
-    "spaces_left": 11,
-    "registration": "Register",
-    "lat": 44.304801,
-    "lng": -78.31995,
-    "geocode_source": "nominatim:Peterborough"
-  },
-  {
     "id": "6955814",
     "url": "https://ofo25.wildapricot.org/event-6955814",
     "title": "Webinar: Making Birding More Inclusive to Neurodivergent People",
@@ -83,7 +68,7 @@
     "end": "2027-02-20",
     "ongoing": false,
     "location": "Caledonia",
-    "spaces_left": 8,
+    "spaces_left": 7,
     "registration": "Register",
     "lat": 43.692323,
     "lng": -79.46534,
@@ -113,7 +98,7 @@
     "end": "2027-03-06",
     "ongoing": false,
     "location": "Port Rowan, Norfolk County",
-    "spaces_left": 29,
+    "spaces_left": 28,
     "registration": "Register",
     "lat": 42.623613,
     "lng": -80.450178,
